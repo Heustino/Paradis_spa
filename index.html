@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paradis du Bien-Être · SPA depuis 1999</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <span>Paradis du Bien-Être</span>
+    <span>SPA · Depuis 1999</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">Notre Histoire</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#experience">L'Expérience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:242163818" class="nav-cta">Réserver</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#about" onclick="toggleMenu()">Notre Histoire</a>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#experience" onclick="toggleMenu()">L'Expérience</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="tel:242163818" style="color:var(--gold);font-size:1.1rem;letter-spacing:0.15em;">242 16 38 18</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Bienvenue au Paradis · Depuis 1999</p>
+    <h1 class="hero-title">
+      Paradis du<br>
+      <em>Bien-Être</em>
+    </h1>
+    <div class="hero-divider">
+      <span></span>
+      <div class="hero-divider-diamond"></div>
+      <span></span>
+    </div>
+    <p class="hero-subtitle">"Le bien-être a une adresse depuis 1999"</p>
+    <div class="hero-badges">
+      <div class="badge">Beauté</div>
+      <div class="badge">Détente</div>
+      <div class="badge">Éclat</div>
+    </div>
+    <div class="hero-actions">
+      <a href="#services" class="btn-primary">Découvrir nos soins</a>
+      <a href="#contact" class="btn-outline">Prendre rendez-vous</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Défiler</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-visual reveal">
+    <div class="about-frame">
+      <div class="about-corner tl"></div>
+      <div class="about-corner tr"></div>
+      <div class="about-corner bl"></div>
+      <div class="about-corner br"></div>
+      <div class="about-frame-inner">
+        🌸<br>SPA
+      </div>
+    </div>
+    <div class="about-badge">
+      <strong>25+</strong>
+      <small>ans<br>d'excellence</small>
+    </div>
+  </div>
+  <div class="about-text reveal" style="transition-delay: 0.2s">
+    <span class="section-tag">Notre Histoire</span>
+    <h2 class="section-title">Un univers dédié à<br><em>votre épanouissement</em></h2>
+    <p class="section-lead" style="margin-bottom: 1.5rem;">
+      Depuis 1999, le Spa Paradis du Bien-Être est votre sanctuaire de beauté et de sérénité. 
+      Nous avons consacré plus de 25 années à perfectionner l'art du soin, mariant techniques ancestrales et innovations contemporaines.
+    </p>
+    <p class="section-lead">
+      Chaque visite est une invitation à l'évasion — un voyage sensoriel pensé pour révéler votre éclat naturel et restaurer votre équilibre intérieur.
+    </p>
+    <div class="about-stats">
+      <div class="stat">
+        <strong>25+</strong>
+        <span>Années d'expérience</span>
+      </div>
+      <div class="stat">
+        <strong>10K+</strong>
+        <span>Clients satisfaits</span>
+      </div>
+      <div class="stat">
+        <strong>15+</strong>
+        <span>Soins proposés</span>
+      </div>
+      <div class="stat">
+        <strong>4</strong>
+        <span>Spécialités maîtresses</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header reveal">
+    <div>
+      <span class="section-tag">Nos Soins</span>
+      <h2 class="section-title">L'art du soin,<br><em>sublimé</em></h2>
+    </div>
+    <p class="section-lead" style="max-width: 350px; font-size: 0.82rem;">
+      Chaque soin est une expérience unique, conçue pour vous faire vivre un moment de plénitude absolue.
+    </p>
+  </div>
+  <div class="services-grid reveal" style="transition-delay: 0.2s">
+    <div class="service-card">
+      <span class="service-num">01</span>
+      <span class="service-icon">💆</span>
+      <h3>Massage Thérapeutique & Détente</h3>
+      <p>Libérez vos tensions avec nos massages experts — du soin thérapeutique profond aux rituels de détente absolue, adaptés à chaque corps.</p>
+      <div class="service-line"></div>
+    </div>
+    <div class="service-card">
+      <span class="service-num">02</span>
+      <span class="service-icon">✨</span>
+      <h3>Soins du Visage</h3>
+      <p>Révélez la lumière naturelle de votre peau grâce à nos protocoles de soins visage personnalisés, conçus pour sublimer chaque carnation.</p>
+      <div class="service-line"></div>
+    </div>
+    <div class="service-card">
+      <span class="service-num">03</span>
+      <span class="service-icon">🫧</span>
+      <h3>Hammam & Rituels Orientaux</h3>
+      <p>Plongez dans la tradition orientale avec nos bains hammam purifiants et rituels ancestraux qui nettoient le corps et apaisent l'esprit.</p>
+      <div class="service-line"></div>
+    </div>
+    <div class="service-card">
+      <span class="service-num">04</span>
+      <span class="service-icon">🎓</span>
+      <h3>Formations Professionnelles</h3>
+      <p>Transmettez votre passion : nos formations certifiées permettent aux professionnels d'acquérir les techniques d'excellence du bien-être.</p>
+      <div class="service-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div class="experience-inner">
+    <div class="experience-pillar reveal">
+      <span class="section-tag">L'Expérience</span>
+      <h2 class="section-title">Pourquoi nous<br><em>choisir ?</em></h2>
+      <p class="section-lead">Chaque détail de votre visite est pensé pour vous offrir un moment d'exception unique et mémorable.</p>
+    </div>
+    <div class="experience-items reveal" style="transition-delay: 0.2s">
+      <div class="exp-item">
+        <span class="exp-num">— 01</span>
+        <div class="exp-content">
+          <h4>Expertise reconnue depuis 1999</h4>
+          <p>Plus de 25 années de savoir-faire nous confèrent une expertise inégalée dans l'art du soin et du bien-être. Notre équipe est formée aux meilleures techniques mondiales.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <span class="exp-num">— 02</span>
+        <div class="exp-content">
+          <h4>Produits de haute qualité</h4>
+          <p>Nous sélectionnons rigoureusement des produits naturels et des formulations de luxe pour garantir des résultats visibles et durables sur votre peau.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <span class="exp-num">— 03</span>
+        <div class="exp-content">
+          <h4>Un cadre apaisant et exclusif</h4>
+          <p>Dès que vous franchissez nos portes, vous entrez dans un univers sensoriel où chaque détail — lumière, parfum, musique — est orchestré pour votre bien-être.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <span class="exp-num">— 04</span>
+        <div class="exp-content">
+          <h4>Soins sur-mesure personnalisés</h4>
+          <p>Chaque soin est adapté à votre morphologie, votre peau et vos besoins du moment. Vous repartez transformé, revitalisé et rayonnant.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2>Offrez-vous un moment<br><em style="color:var(--gold-light); font-style:italic;">d'exception</em></h2>
+  <p>Un univers dédié à la beauté, à la détente et à l'épanouissement de soi.</p>
+  <div class="cta-actions">
+    <a href="tel:242163818" class="btn-primary">📞 Appeler maintenant</a>
+    <a href="https://wa.me/699068218" class="btn-outline" target="_blank">💬 WhatsApp</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="reveal">
+    <span class="section-tag">Contact & Réservation</span>
+    <h2 class="section-title">Entrons en<br><em>contact</em></h2>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal" style="transition-delay: 0.1s">
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-item-text">
+          <strong>Téléphone</strong>
+          <a href="tel:242163818">242 16 38 18</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">💬</div>
+        <div class="contact-item-text">
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/699068218" target="_blank">699 06 82 18</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕯</div>
+        <div class="contact-item-text">
+          <strong>Spécialités</strong>
+          <span style="font-size:0.85rem; font-family:'Raleway'; line-height:1.7;">
+            Massage · Soins visage<br>
+            Hammam · Formations
+          </span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">⏰</div>
+        <div class="contact-item-text">
+          <strong>Disponibilité</strong>
+          <span>Sur rendez-vous</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form reveal" style="transition-delay: 0.2s">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Prénom</label>
+          <input type="text" placeholder="Votre prénom">
+        </div>
+        <div class="form-group">
+          <label>Nom</label>
+          <input type="text" placeholder="Votre nom">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Téléphone / WhatsApp</label>
+        <input type="tel" placeholder="+XXX XX XX XX">
+      </div>
+      <div class="form-group">
+        <label>Soin souhaité</label>
+        <select>
+          <option value="" disabled selected>Choisissez un soin...</option>
+          <option>Massage Thérapeutique</option>
+          <option>Massage de Détente</option>
+          <option>Soin du Visage</option>
+          <option>Hammam & Rituel Oriental</option>
+          <option>Formation Professionnelle</option>
+          <option>Autre / Renseignement</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea rows="4" placeholder="Précisez votre demande, vos disponibilités..."></textarea>
+      </div>
+      <button class="btn-primary" style="width:100%; padding:1.1rem;" onclick="submitForm()">
+        Envoyer ma demande →
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:1rem;">
+        <span>Paradis du Bien-Être</span>
+        <span>SPA · Depuis 1999</span>
+      </div>
+      <p>Un univers dédié à la beauté, à la détente et à l'épanouissement de soi. Votre bien-être est notre vocation depuis 25 ans.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Massage Thérapeutique</a></li>
+        <li><a href="#services">Soins du Visage</a></li>
+        <li><a href="#services">Hammam Oriental</a></li>
+        <li><a href="#services">Formations Pro</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:242163818">📞 242 16 38 18</a></li>
+        <li><a href="https://wa.me/699068218">💬 699 06 82 18</a></li>
+        <li><a href="#contact">Prendre RDV</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Spa Paradis du Bien-Être · Tous droits réservés · Le bien-être a une adresse depuis 1999</p>
+    <div class="footer-social">
+      <a class="social-btn" href="https://wa.me/699068218" target="_blank">💬</a>
+      <a class="social-btn" href="tel:242163818">📞</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a class="wa-float" href="https://wa.me/699068218" target="_blank" title="Chat WhatsApp">💬</a>
+
+<!-- Toast -->
+<div class="toast" id="toast">✓ Message envoyé ! Nous vous répondrons rapidement.</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
